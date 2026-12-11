@@ -5,3 +5,8 @@ export function renderSearchBanner(queryParam) {
   const query = queryParam ?? params.get("q") ?? "";
   banner.innerHTML = `<p>Showing results for: ${query}</p>`;
 }
+
+export function clearSearchBanner() {
+  const banner = document.getElementById("search-banner");
+  if (banner) banner.innerHTML = "";
+}
