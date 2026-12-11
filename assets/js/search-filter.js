@@ -10,3 +10,7 @@ export function clearSearchBanner() {
   const banner = document.getElementById("search-banner");
   if (banner) banner.innerHTML = "";
 }
+
+export function getSearchQuery() {
+  return new URLSearchParams(window.location.search).get("q") ?? "";
+}
